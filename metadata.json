@@ -1,0 +1,6 @@
+{
+  "name": "AuraLock - Continuous Driver Biometrics",
+  "description": "Enterprise-grade continuous driver authentication via edge behavioral biometrics and CAN-bus threat mitigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
